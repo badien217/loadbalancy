@@ -13,8 +13,8 @@ const getQueue = () => {
         attempts:    config.queue.attempts,
         backoff:     config.queue.backoff,
         timeout:     config.queue.jobTimeout,
-        removeOnComplete: 100,  // giữ 100 completed jobs gần nhất
-        removeOnFail:     200,  // giữ 200 failed jobs để debug
+        removeOnComplete: 100,  
+        removeOnFail:     200,  
       },
     });
     logger.info(`[Queue] Producer ready — queue: ${config.queue.name}`);

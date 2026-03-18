@@ -10,7 +10,7 @@ const connect = () => {
       host:                config.redis.host,
       port:                config.redis.port,
       password:            config.redis.password,
-      maxRetriesPerRequest: null,  // BullMQ bắt buộc phải null
+      maxRetriesPerRequest: null,  
       enableOfflineQueue:  false,
       lazyConnect:         true,
       retryStrategy: (times) => {
